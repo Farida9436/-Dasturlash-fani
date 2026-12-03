@@ -1,0 +1,2 @@
+# -Dasturlash-fani
+# # vazifa
