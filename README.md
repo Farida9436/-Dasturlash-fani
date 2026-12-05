@@ -16,11 +16,11 @@
   -2
   -3
   -4
-int[,] baholar = new int[3, 4] {
+int[,] baholar = new int[4, 4] {
  { 5, 4, 5, 3 }, // 1-talaba
  { 4, 4, 3, 5 }, // 2-talaba
  { 5, 5, 5, 4 } // 3-talaba
-};
+{ 4, 5, 4, 5} / / 4-talaba
 for (int i = 0; i < 3; i++)
 {
  int yigindi = 0;
